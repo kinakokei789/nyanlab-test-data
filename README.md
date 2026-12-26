@@ -21,12 +21,12 @@ psql -X -v ON_ERROR_STOP=1 -d YOUR_LOCAL_TEST_DB -f check.sql
 | 000124 | 1234567890123456 | EMPTY |
 | 000125 | 1234567890123457 | a,b |
 
-CSVの構造確認には [NyanLab CSV取り込み前チェック](https://tools.nyanlab.link/ja/csv-import-checker) も利用できます。
+CSVの構造確認には [NyanLab CSV取り込み前チェック](https://nyanlab.link/ja/csv-import-checker) も利用できます。
 
 ## English
 
 Run the command above from the repository root against a disposable local PostgreSQL database. The script uses a temporary table and rolls back, asserting that leading zeros, long identifiers, null values, empty strings and quoted commas survive import. Tested on PostgreSQL 14.25.
 
-For a browser-based CSV structure check, see [NyanLab CSV Import Checker](https://tools.nyanlab.link/en/csv-import-checker). PostgreSQL itself determines NULL handling according to the COPY settings.
+For a browser-based CSV structure check, see [NyanLab CSV Import Checker](https://nyanlab.link/en/csv-import-checker). PostgreSQL itself determines NULL handling according to the COPY settings.
 
 Reference: [PostgreSQL 14 COPY](https://www.postgresql.org/docs/14/sql-copy.html).
